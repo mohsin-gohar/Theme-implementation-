@@ -17,5 +17,14 @@ namespace themeimplementation.controllers
         {
             return View();
         }
+        public class DashboardController : Controller
+        {
+            public IActionResult Index()
+            {
+                return View("Dash_index"); 
+            }
+        }
+
+
     }
 }

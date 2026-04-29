@@ -33,3 +33,4 @@ D:\laravelproject\Themeimplementation\WebApplication2\obj\Debug\net8.0\WebApplic
 D:\laravelproject\Themeimplementation\WebApplication2\obj\Debug\net8.0\WebApplication2.genruntimeconfig.cache
 D:\laravelproject\Themeimplementation\WebApplication2\obj\Debug\net8.0\ref\WebApplication2.dll
 D:\laravelproject\Themeimplementation\WebApplication2\bin\Debug\net8.0\libman.json
+D:\laravelproject\Themeimplementation\WebApplication2\obj\Debug\net8.0\WebApplication2.sourcelink.json
